@@ -1,0 +1,96 @@
+/* ============================================================
+   animations.css — Blush Pink Dashboard
+   ============================================================ */
+
+/* Spin — gradient rings */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Float — hero photo */
+@keyframes photoFloat {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-14px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Float orbs */
+@keyframes floatOrb {
+  0%   { transform: translateY(0px) scale(1); }
+  50%  { transform: translateY(-18px) scale(1.04); }
+  100% { transform: translateY(0px) scale(1); }
+}
+
+/* Petal float (smaller amplitude) */
+@keyframes petalFloat {
+  0%   { transform: translateY(0px) rotate(0deg); }
+  50%  { transform: translateY(-8px) rotate(8deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* Glow dot pulse */
+@keyframes glowDot {
+  0%   { box-shadow: 0 0 4px 1px rgba(107,207,160,0.5); }
+  50%  { box-shadow: 0 0 10px 3px rgba(107,207,160,0.9); }
+  100% { box-shadow: 0 0 4px 1px rgba(107,207,160,0.5); }
+}
+
+/* Fade in */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Fade in up */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Shimmer — decorative */
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+
+/* Stagger delays */
+.delay-1 { transition-delay: 0.08s !important; }
+.delay-2 { transition-delay: 0.16s !important; }
+.delay-3 { transition-delay: 0.24s !important; }
+.delay-4 { transition-delay: 0.32s !important; }
+.delay-5 { transition-delay: 0.40s !important; }
+
+/* Grid children stagger */
+.stat-row       .animate-on-scroll:nth-child(1) { transition-delay: 0.05s; }
+.stat-row       .animate-on-scroll:nth-child(2) { transition-delay: 0.12s; }
+.stat-row       .animate-on-scroll:nth-child(3) { transition-delay: 0.19s; }
+.stat-row       .animate-on-scroll:nth-child(4) { transition-delay: 0.26s; }
+
+.project-cards  .animate-on-scroll:nth-child(1) { transition-delay: 0.05s; }
+.project-cards  .animate-on-scroll:nth-child(2) { transition-delay: 0.14s; }
+.project-cards  .animate-on-scroll:nth-child(3) { transition-delay: 0.23s; }
+
+.cert-cards     .animate-on-scroll:nth-child(1) { transition-delay: 0.05s; }
+.cert-cards     .animate-on-scroll:nth-child(2) { transition-delay: 0.14s; }
+.cert-cards     .animate-on-scroll:nth-child(3) { transition-delay: 0.23s; }
+
+.tools-grid     .animate-on-scroll:nth-child(1) { transition-delay: 0.04s; }
+.tools-grid     .animate-on-scroll:nth-child(2) { transition-delay: 0.08s; }
+.tools-grid     .animate-on-scroll:nth-child(3) { transition-delay: 0.12s; }
+.tools-grid     .animate-on-scroll:nth-child(4) { transition-delay: 0.16s; }
+.tools-grid     .animate-on-scroll:nth-child(5) { transition-delay: 0.20s; }
+.tools-grid     .animate-on-scroll:nth-child(6) { transition-delay: 0.24s; }
+.tools-grid     .animate-on-scroll:nth-child(7) { transition-delay: 0.28s; }
+.tools-grid     .animate-on-scroll:nth-child(8) { transition-delay: 0.32s; }
+
+.about-info-grid .animate-on-scroll:nth-child(1) { transition-delay: 0.06s; }
+.about-info-grid .animate-on-scroll:nth-child(2) { transition-delay: 0.12s; }
+.about-info-grid .animate-on-scroll:nth-child(3) { transition-delay: 0.18s; }
+.about-info-grid .animate-on-scroll:nth-child(4) { transition-delay: 0.24s; }
+
+/* Scrollbar — blush pink */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #EFC5CF; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #D99AA8; }
